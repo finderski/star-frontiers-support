@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Modern UPF Logo</title>
+  <desc id="desc">A modernized United Planetary Federation UPF emblem with transparent background, cyan-blue gradients, geometric lettering, and a central trident motif.</desc>
+  <defs>
+    <linearGradient id="upfFill" x1="238" y1="98" x2="935" y2="608" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B9E8FF"/>
+      <stop offset="0.45" stop-color="#50BFF6"/>
+      <stop offset="1" stop-color="#0D68C6"/>
+    </linearGradient>
+    <linearGradient id="upfDark" x1="600" y1="120" x2="600" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B97E0"/>
+      <stop offset="1" stop-color="#063C8B"/>
+    </linearGradient>
+    <linearGradient id="upfHighlight" x1="229" y1="167" x2="976" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8FAFF"/>
+      <stop offset="1" stop-color="#34D8FF"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.10 0 0 0 0 0.65 0 0 0 0 1 0 0 0 0.55 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="tightGlow" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.25 0 0 0 0 0.85 0 0 0 0 1 0 0 0 0.75 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#softGlow)">
+    <!-- top command bar -->
+    <path d="M265 124H935L918 158H282L265 124Z" fill="url(#upfFill)" stroke="#08386F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M293 138H907" stroke="url(#upfHighlight)" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- side chevrons / orbit markers -->
+    <path d="M131 284L268 221L318 357L131 284Z" fill="url(#upfDark)" stroke="#08386F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M181 284L249 254L275 323L181 284Z" fill="url(#upfHighlight)" opacity="0.95"/>
+    <path d="M1069 284L932 221L882 357L1069 284Z" fill="url(#upfDark)" stroke="#08386F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M1019 284L951 254L925 323L1019 284Z" fill="url(#upfHighlight)" opacity="0.95"/>
+
+    <!-- U -->
+    <path d="M318 170H394V359L501 379V170H577V448L318 411V170Z" fill="url(#upfFill)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M356 194V340L464 360" stroke="#C8F1FF" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+
+    <!-- P -->
+    <path d="M617 170H785C824 170 856 202 856 241V286C856 326 824 358 785 358H692V439H617V170Z" fill="url(#upfFill)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M692 238H777V292H692V238Z" fill="none" stroke="#07376C" stroke-width="34" stroke-linejoin="round"/>
+    <path d="M692 238H777V292H692V238Z" fill="transparent" stroke="#BFEFFF" stroke-width="5" opacity="0.5"/>
+
+    <!-- F -->
+    <path d="M897 170H1040L1008 240H973V292H913V359L897 362V170Z" fill="url(#upfFill)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M973 240H1008M973 292H1031" stroke="#06386D" stroke-width="50" stroke-linecap="butt" opacity="0.98"/>
+    <path d="M928 196H1003" stroke="#C8F1FF" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+
+    <!-- lower swept bar -->
+    <path d="M330 398L548 429L600 477L652 429L870 398L858 429L642 488L600 531L558 488L342 429L330 398Z" fill="url(#upfFill)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M418 417L536 435L584 477" stroke="url(#upfHighlight)" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+    <path d="M782 417L664 435L616 477" stroke="url(#upfHighlight)" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- trident pillars -->
+    <path d="M501 455L567 474L584 588L540 538L501 455Z" fill="url(#upfDark)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M699 455L633 474L616 588L660 538L699 455Z" fill="url(#upfDark)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M574 463H626L626 632L600 663L574 632V463Z" fill="url(#upfFill)" stroke="#06386D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M600 480V625" stroke="url(#upfHighlight)" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- crisp highlight strokes above glow group -->
+  <g filter="url(#tightGlow)" opacity="0.75">
+    <path d="M286 126H934" stroke="#AEEBFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M600 532L642 488L853 431" stroke="#7DEBFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M600 532L558 488L347 431" stroke="#7DEBFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

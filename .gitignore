@@ -2,7 +2,5 @@
 !.gitignore
 ._*
 .DS_Store
-notes.md
 rules/
-prompt.md
-thePlan/
+.claude/
